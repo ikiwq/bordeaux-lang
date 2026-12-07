@@ -1,14 +1,1 @@
-## Build & debug directories ##
-cmake-build-debug/
-build/
-.cache/
-
-## IDEs ##
-.idea/
-
-## Envs ##
-.env*
-
-## Test files ##
-main.c
-out
+*/target/

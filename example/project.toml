@@ -1,0 +1,5 @@
+[package]
+name = "example"
+description = "A brief description of your project"
+version = "0.0.1"
+author = "Author name"
